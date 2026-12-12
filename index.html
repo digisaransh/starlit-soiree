@@ -25,7 +25,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
   </noscript>
 
-  <!-- Meta Pixel Code (1177073685175793 — PageView + AddToCart only; autoConfig disabled) -->
+  <!-- Meta Pixel Code (1177073685175793 — Fires PageView only after first fold is painted & visible) -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -37,7 +37,30 @@
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('set', 'autoConfig', 'false', '1177073685175793');
     fbq('init', '1177073685175793');
-    fbq('track', 'PageView');
+
+    (function () {
+      var pageViewFired = false;
+      function fireRenderedPageView() {
+        if (pageViewFired || document.visibilityState !== 'visible') return;
+        pageViewFired = true;
+        fbq('track', 'PageView');
+      }
+      function scheduleFirstFoldPaint() {
+        requestAnimationFrame(function () {
+          requestAnimationFrame(fireRenderedPageView);
+        });
+      }
+      if (document.readyState === 'complete' || document.readyState === 'interactive') {
+        scheduleFirstFoldPaint();
+      } else {
+        document.addEventListener('DOMContentLoaded', scheduleFirstFoldPaint, { once: true });
+      }
+      document.addEventListener('visibilitychange', function () {
+        if (!pageViewFired && document.visibilityState === 'visible') {
+          scheduleFirstFoldPaint();
+        }
+      });
+    })();
   </script>
 
   <style>
