@@ -7,969 +7,194 @@
   <meta name="description" content="Welcome 2027 under the Udaipur stars with Twin Strings live at Taj Exotica Resort & Spa, Aravali on 31 December 2026. Reserve your curated New Year's Eve experience on thumpN." />
   <meta name="theme-color" content="#0B0907" />
 
-  <!-- Resource Hints & Preconnects for Instant Edge Loading -->
+  <!-- Early TLS/DNS Preconnects -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.sanity.io" crossorigin />
-  <link rel="preconnect" href="https://gos3.ibcdn.com" crossorigin />
   <link rel="preconnect" href="https://admin.artistarena.in" crossorigin />
+  <link rel="dns-prefetch" href="https://gos3.ibcdn.com" />
   <link rel="dns-prefetch" href="https://connect.facebook.net" />
 
-  <!-- Preload Critical Above-the-Fold Hero Imagery -->
-  <link rel="preload" as="image" href="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=960&auto=format&q=85" fetchpriority="high" />
+  <!-- High-Priority Preloads for First-Fold Hero Visuals -->
+  <link rel="preload" as="image" href="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=880&fm=webp&q=82" fetchpriority="high" />
   <link rel="preload" as="image" href="https://admin.artistarena.in/public/uploads/artists/69dddb28748b3_Twin_Strings.webp" fetchpriority="high" />
 
-  <!-- Non-Render-Blocking Luxury Google Fonts -->
+  <!-- Non-Render-Blocking Google Fonts -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
   </noscript>
 
-  <!-- Meta Pixel Code (1177073685175793 — Fires PageView only after first fold is painted & visible) -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('set', 'autoConfig', 'false', '1177073685175793');
-    fbq('init', '1177073685175793');
-
-    (function () {
-      var pageViewFired = false;
-      function fireRenderedPageView() {
-        if (pageViewFired || document.visibilityState !== 'visible') return;
-        pageViewFired = true;
-        fbq('track', 'PageView');
-      }
-      function scheduleFirstFoldPaint() {
-        requestAnimationFrame(function () {
-          requestAnimationFrame(fireRenderedPageView);
-        });
-      }
-      if (document.readyState === 'complete' || document.readyState === 'interactive') {
-        scheduleFirstFoldPaint();
-      } else {
-        document.addEventListener('DOMContentLoaded', scheduleFirstFoldPaint, { once: true });
-      }
-      document.addEventListener('visibilitychange', function () {
-        if (!pageViewFired && document.visibilityState === 'visible') {
-          scheduleFirstFoldPaint();
-        }
-      });
-    })();
-  </script>
-
   <style>
-    :root {
-      --bg-obsidian: #0B0907;
-      --bg-velvet: #14110E;
-      --bg-card: #191410;
-      --gold-primary: #D4AF6A;
-      --gold-light: #EAD3A3;
-      --gold-muted: rgba(212, 175, 106, 0.24);
-      --gold-border: rgba(212, 175, 106, 0.36);
-      --text-ivory: #F5EFE6;
-      --text-sand: #CBBFA9;
-      --text-dim: #9C8F7A;
-      --font-serif: 'Cormorant Garamond', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: #060504;
-      color: var(--text-ivory);
-      font-family: var(--font-sans);
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    body {
-      min-height: 100vh;
-      background: radial-gradient(circle at 50% 0%, #1C1611 0%, var(--bg-obsidian) 58%, #070504 100%);
-      display: flex;
-      justify-content: center;
-      overflow-x: hidden;
-    }
-
-    /* Mobile-First Luxury Invitation Container */
-    .page-shell {
-      position: relative;
-      width: 100%;
-      max-width: 460px;
-      min-height: 100vh;
-      background: linear-gradient(180deg, #130F0C 0%, var(--bg-obsidian) 32%, #0D0A08 100%);
-      box-shadow: 0 0 80px rgba(0, 0, 0, 0.9);
-      padding-top: 12px;
-      padding-bottom: 108px;
-      overflow: hidden;
-    }
-
-    /* Continuous Double-Line Champagne Gold Perimeter Frame + Solid Obsidian Outer Bezel Mask */
-    .luxury-frame-border {
-      position: fixed;
-      top: 10px;
-      bottom: 10px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 20px);
-      max-width: 440px;
-      border: 1px solid rgba(212, 175, 106, 0.48);
-      border-radius: 18px;
-      /* Masks scrolling content outside the frame & rounded corners in solid obsidian */
-      box-shadow: 0 0 0 28px #0B0907;
-      pointer-events: none;
-      z-index: 40;
-    }
-
-    .luxury-frame-border::before {
-      content: '';
-      position: absolute;
-      inset: 4px;
-      border: 1px solid rgba(234, 211, 163, 0.22);
-      border-radius: 14px;
-    }
-
-    /* Subtle top edge vignette inside the frame so scrolling photos fade smoothly at the top border */
-    .luxury-frame-border::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 22px;
-      border-radius: 17px 17px 0 0;
-      background: linear-gradient(180deg, rgba(11, 9, 7, 0.82) 0%, rgba(11, 9, 7, 0) 100%);
-    }
-
-    .corner-star {
-      position: absolute;
-      width: 10px;
-      height: 10px;
-      color: var(--gold-light);
-      opacity: 0.78;
-      font-size: 9px;
-      line-height: 10px;
-      text-align: center;
-      z-index: 2;
-    }
-    .corner-star.tl { top: 2px; left: 3px; }
-    .corner-star.tr { top: 2px; right: 3px; }
-    .corner-star.bl { bottom: 2px; left: 3px; }
-    .corner-star.br { bottom: 2px; right: 3px; }
-
-    /* GPU-Accelerated Udaipur Night-Sky Twinkling & Falling Stars */
-    .celestial-canvas {
-      position: fixed;
-      top: 10px;
-      bottom: 10px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 20px);
-      max-width: 440px;
-      border-radius: 18px;
-      pointer-events: none;
-      z-index: 1;
-      overflow: hidden;
-      contain: strict;
-    }
-
-    .star-twinkle {
-      position: absolute;
-      border-radius: 50%;
-      background: radial-gradient(circle, #FFF8E7 0%, var(--gold-light) 45%, transparent 75%);
-      will-change: opacity, transform;
-      animation: twinklePulse var(--dur, 4s) ease-in-out infinite var(--delay, 0s);
-    }
-
-    .star-twinkle.four-point {
-      border-radius: 0;
-      background: transparent;
-    }
-    .star-twinkle.four-point::before,
-    .star-twinkle.four-point::after {
-      content: '';
-      position: absolute;
-      background: linear-gradient(90deg, transparent, #FFF6DF, transparent);
-      top: 50%;
-      left: 0;
-      width: 100%;
-      height: 1px;
-      transform: translateY(-50%);
-    }
-    .star-twinkle.four-point::after {
-      transform: translateY(-50%) rotate(90deg);
-    }
-
-    @keyframes twinklePulse {
-      0%, 100% { opacity: 0.16; transform: scale(0.82); }
-      50% { opacity: 0.92; transform: scale(1.25); }
-    }
-
-    .falling-star {
-      position: absolute;
-      width: 72px;
-      height: 1.5px;
-      background: linear-gradient(90deg, rgba(255, 246, 223, 0.95) 0%, rgba(212, 175, 106, 0.45) 45%, transparent 100%);
-      border-radius: 999px;
-      opacity: 0;
-      will-change: transform, opacity;
-      animation: meteorGlide var(--fdur, 7s) cubic-bezier(0.22, 1, 0.36, 1) infinite var(--fdelay, 1s);
-    }
-
-    .falling-star::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 50%;
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: #FFF9EB;
-      box-shadow: 0 0 8px 2px rgba(234, 211, 163, 0.85);
-      transform: translateY(-50%);
-    }
-
-    @keyframes meteorGlide {
-      0% {
-        opacity: 0;
-        transform: translate3d(60px, -40px, 0) rotate(-32deg) scaleX(0.6);
-      }
-      12% {
-        opacity: 0.9;
-      }
-      38% {
-        opacity: 0;
-        transform: translate3d(-220px, 145px, 0) rotate(-32deg) scaleX(1.1);
-      }
-      100% {
-        opacity: 0;
-        transform: translate3d(-220px, 145px, 0) rotate(-32deg) scaleX(1.1);
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .star-twinkle, .falling-star {
-        animation: none !important;
-        opacity: 0.35;
-      }
-      .falling-star { display: none; }
-    }
-
-    /* Main Content Layer Strictly Inside Frame Insets */
-    .content-layer {
-      position: relative;
-      z-index: 2;
-      padding-left: 10px;
-      padding-right: 10px;
-    }
-
-    /* Top Event Bar */
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 22px 14px;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-    }
-
-    .top-bar span {
-      white-space: nowrap;
-    }
-
-    .top-divider {
-      height: 1px;
-      margin: 0 22px;
-      background: linear-gradient(90deg, transparent, rgba(212, 175, 106, 0.35), transparent);
-    }
-
-    /* Hero Section — Zero CTA First Fold */
-    .hero {
-      padding: 20px 20px 26px;
-      text-align: center;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--gold-primary);
-      margin-bottom: 10px;
-    }
-
-    .hero-title {
-      font-family: var(--font-serif);
-      font-size: 35px;
-      font-weight: 600;
-      line-height: 1.12;
-      color: var(--text-ivory);
-      letter-spacing: -0.01em;
-      margin-bottom: 12px;
-    }
-
-    .hero-title em {
-      font-style: italic;
-      color: var(--gold-light);
-      font-weight: 500;
-    }
-
-    .hero-sub {
-      font-size: 13.5px;
-      line-height: 1.65;
-      color: var(--text-sand);
-      max-width: 375px;
-      margin: 0 auto 22px;
-    }
-
-    /* Layered Taj Exotica Aravali Background + Twin Strings Foreground Hero Card */
-    .hero-composite-card {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      border-radius: 20px;
-      overflow: hidden;
-      border: 1px solid var(--gold-border);
-      background: #14100C;
-      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.72), inset 0 0 0 1px rgba(255, 244, 220, 0.08);
-      margin-bottom: 20px;
-    }
-
-    .hero-bg-venue {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 35%;
-      filter: brightness(0.86) contrast(1.06);
-      transform: scale(1.02);
-      transition: transform 8s ease-out;
-    }
-
-    .hero-vignette {
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(180deg, rgba(11, 9, 7, 0.25) 0%, rgba(11, 9, 7, 0.12) 38%, rgba(11, 9, 7, 0.88) 76%, #0B0907 100%),
-        radial-gradient(circle at 50% 72%, rgba(212, 175, 106, 0.22) 0%, transparent 62%);
-      pointer-events: none;
-    }
-
-    .hero-fg-artist-wrap {
-      position: absolute;
-      left: 50%;
-      bottom: 0;
-      transform: translateX(-50%);
-      width: 84%;
-      height: 56%;
-      border-radius: 18px 18px 0 0;
-      overflow: hidden;
-      border-top: 1px solid rgba(234, 211, 163, 0.45);
-      border-left: 1px solid rgba(234, 211, 163, 0.25);
-      border-right: 1px solid rgba(234, 211, 163, 0.25);
-      box-shadow: 0 -12px 34px rgba(0, 0, 0, 0.75);
-      background: #1B0E0D;
-    }
-
-    .hero-fg-artist {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-    }
-
-    .hero-fg-artist-fade {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, transparent 68%, rgba(11, 9, 7, 0.65) 100%);
-      pointer-events: none;
-    }
-
-    /* Live FOMO Countdown Clock */
-    .countdown-box {
-      background: linear-gradient(180deg, rgba(25, 20, 16, 0.92) 0%, rgba(16, 13, 10, 0.96) 100%);
-      border: 1px solid var(--gold-border);
-      border-radius: 16px;
-      padding: 14px 14px 16px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-    }
-
-    .countdown-label {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 10px;
-    }
-
-    .pulse-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--gold-primary);
-      box-shadow: 0 0 8px var(--gold-primary);
-      animation: dotPulse 2s ease-in-out infinite;
-    }
-
-    @keyframes dotPulse {
-      0%, 100% { opacity: 0.45; transform: scale(0.9); }
-      50% { opacity: 1; transform: scale(1.2); }
-    }
-
-    .countdown-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
-    }
-
-    .cd-unit {
-      background: rgba(11, 9, 7, 0.72);
-      border: 1px solid rgba(212, 175, 106, 0.22);
-      border-radius: 12px;
-      padding: 9px 4px;
-      text-align: center;
-    }
-
-    .cd-num {
-      display: block;
-      font-family: var(--font-serif);
-      font-size: 25px;
-      font-weight: 600;
-      line-height: 1.05;
-      color: var(--text-ivory);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cd-tag {
-      display: block;
-      font-size: 9px;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-dim);
-      margin-top: 3px;
-    }
-
-    /* Section Containers & Progressive Reveal */
-    .section {
-      padding: 26px 20px 10px;
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .section-head {
-      margin-bottom: 18px;
-    }
-
-    .section-title {
-      font-family: var(--font-serif);
-      font-size: 29px;
-      font-weight: 600;
-      line-height: 1.15;
-      color: var(--text-ivory);
-    }
-
-    .section-title em {
-      font-style: italic;
-      color: var(--gold-light);
-      font-weight: 500;
-    }
-
-    /* Editorial Venue & Gala Cards (Lazy-Loaded Below the Fold) */
-    .story-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .story-card {
-      background: var(--bg-card);
-      border: 1px solid rgba(212, 175, 106, 0.26);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
-    }
-
-    .story-img-wrap {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      background: #1D1712;
-    }
-
-    .story-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .story-body {
-      padding: 16px 18px 18px;
-    }
-
-    .story-kicker {
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold-primary);
-      margin-bottom: 6px;
-    }
-
-    .story-heading {
-      font-family: var(--font-serif);
-      font-size: 22px;
-      font-weight: 600;
-      color: var(--text-ivory);
-      margin-bottom: 6px;
-    }
-
-    .story-copy {
-      font-size: 13px;
-      line-height: 1.6;
-      color: var(--text-sand);
-    }
-
-    /* Guest Experience Highlights */
-    .perks-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 11px;
-    }
-
-    .perk-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 13px;
-      background: rgba(25, 20, 16, 0.78);
-      border: 1px solid rgba(212, 175, 106, 0.22);
-      border-radius: 14px;
-      padding: 14px 15px;
-    }
-
-    .perk-icon {
-      flex-shrink: 0;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      border: 1px solid var(--gold-border);
-      background: rgba(212, 175, 106, 0.1);
-      color: var(--gold-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      margin-top: 1px;
-    }
-
-    .perk-title {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--text-ivory);
-      margin-bottom: 3px;
-    }
-
-    .perk-desc {
-      font-size: 12.5px;
-      line-height: 1.52;
-      color: var(--text-sand);
-    }
-
-    /* Headliner Card — Uncropped 1:1 Portrait */
-    .artist-card {
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.52);
-    }
-
-    .artist-img-wrap {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      overflow: hidden;
-      background: #1B0E0D;
-    }
-
-    .artist-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-    }
-
-    .artist-body {
-      padding: 18px 18px 20px;
-    }
-
-    .artist-meta-kicker {
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-primary);
-      margin-bottom: 8px;
-    }
-
-    .artist-bio {
-      font-size: 13px;
-      line-height: 1.62;
-      color: var(--text-sand);
-      margin-bottom: 14px;
-    }
-
-    .genre-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 16px;
-    }
-
-    .genre-pill {
-      font-size: 10.5px;
-      font-weight: 500;
-      color: var(--gold-light);
-      background: rgba(212, 175, 106, 0.09);
-      border: 1px solid rgba(212, 175, 106, 0.25);
-      border-radius: 999px;
-      padding: 5px 10px;
-    }
-
-    /* Social Icon Buttons (Artist Card) */
-    .social-row {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      padding-top: 14px;
-      border-top: 1px solid rgba(212, 175, 106, 0.16);
-    }
-
-    .social-icon-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      color: var(--gold-light);
-      background: rgba(212, 175, 106, 0.08);
-      border: 1px solid rgba(212, 175, 106, 0.28);
-      text-decoration: none;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
-    }
-
-    .social-icon-btn:hover {
-      background: rgba(212, 175, 106, 0.2);
-      border-color: var(--gold-primary);
-      color: var(--text-ivory);
-      transform: translateY(-1px);
-    }
-
-    .social-icon-btn svg {
-      width: 18px;
-      height: 18px;
-      display: block;
-    }
-
-    /* Curated Pass & Stay Tiers */
-    .tiers-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 15px;
-    }
-
-    .tier-card {
-      position: relative;
-      background: linear-gradient(180deg, #1B1510 0%, #130F0C 100%);
-      border: 1px solid rgba(212, 175, 106, 0.28);
-      border-radius: 18px;
-      padding: 18px 18px 20px;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.42);
-    }
-
-    .tier-card.featured {
-      border-color: var(--gold-primary);
-      background: linear-gradient(180deg, #221A12 0%, #15100C 100%);
-      box-shadow: 0 18px 38px rgba(212, 175, 106, 0.12);
-    }
-
-    .tier-badge {
-      display: inline-block;
-      font-size: 9.5px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #0B0907;
-      background: linear-gradient(135deg, var(--gold-light), var(--gold-primary));
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-
-    .tier-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .tier-name {
-      font-family: var(--font-serif);
-      font-size: 23px;
-      font-weight: 600;
-      color: var(--text-ivory);
-    }
-
-    .tier-price {
-      font-family: var(--font-serif);
-      font-size: 22px;
-      font-weight: 600;
-      color: var(--gold-light);
-      white-space: nowrap;
-    }
-
-    .tier-price span {
-      display: block;
-      font-family: var(--font-sans);
-      font-size: 9.5px;
-      font-weight: 500;
-      color: var(--text-dim);
-      text-align: right;
-    }
-
-    .tier-list {
-      list-style: none;
-      margin: 10px 0 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .tier-list li {
-      position: relative;
-      padding-left: 16px;
-      font-size: 12.5px;
-      line-height: 1.5;
-      color: var(--text-sand);
-    }
-
-    .tier-list li::before {
-      content: '✦';
-      position: absolute;
-      left: 0;
-      top: 0;
-      font-size: 9px;
-      color: var(--gold-primary);
-    }
-
-    /* Single-Line Button Protection */
-    .btn-gold {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      width: 100%;
-      padding: 13px 12px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #EDD7A7 0%, #CFA65B 100%);
-      color: #0B0907;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      text-decoration: none;
-      white-space: nowrap;
-      box-shadow: 0 8px 22px rgba(212, 175, 106, 0.25);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .btn-gold:active {
-      transform: scale(0.985);
-    }
-
-    .btn-gold .brand-case {
-      text-transform: none;
-      letter-spacing: 0.01em;
-    }
-
-    /* Footer with Official Artist Logo Buttons */
-    .footer {
-      padding: 24px 20px 16px;
-      text-align: center;
-      font-size: 11px;
-      line-height: 1.65;
-      color: var(--text-dim);
-    }
-
-    .footer strong {
-      color: var(--gold-light);
-      font-weight: 600;
-    }
-
-    .footer-socials-label {
-      margin-top: 14px;
-      font-size: 9.5px;
-      font-weight: 600;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold-primary);
-    }
-
-    .footer-socials {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      margin-top: 10px;
-    }
-
-    .footer-socials a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      color: var(--gold-light);
-      text-decoration: none;
-      border: 1px solid rgba(212, 175, 106, 0.34);
-      background: rgba(212, 175, 106, 0.1);
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
-    }
-
-    .footer-socials a:hover {
-      background: rgba(212, 175, 106, 0.22);
-      border-color: var(--gold-primary);
-      color: var(--text-ivory);
-      transform: translateY(-1px);
-    }
-
-    .footer-socials a svg {
-      width: 18px;
-      height: 18px;
-      display: block;
-    }
-
-    /* Sticky Bottom Bar — Safely Inset Inside the Gold Border */
-    .sticky-bar {
-      position: fixed;
-      bottom: 22px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 44px);
-      max-width: 416px;
-      background: rgba(15, 12, 9, 0.96);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--gold-border);
-      border-radius: 14px;
-      padding: 10px 12px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      z-index: 2147483647;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.92);
-    }
-
-    .sticky-cta {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      padding: 11px 13px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #EDD7A7 0%, #CFA65B 100%);
-      color: #0B0907;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      text-decoration: none;
-      white-space: nowrap;
-      box-shadow: 0 6px 18px rgba(212, 175, 106, 0.28);
-    }
-
-    .sticky-cta .brand-case {
-      text-transform: none;
-      letter-spacing: 0.01em;
-    }
-
-    .sticky-meta {
-      min-width: 0;
-      flex: 1;
-      text-align: right;
-    }
-
-    .sticky-date {
-      font-size: 9.2px;
-      font-weight: 700;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      white-space: nowrap;
-      line-height: 1.25;
-    }
-
-    .sticky-sub {
-      font-size: 10.5px;
-      font-weight: 500;
-      color: var(--text-sand);
-      white-space: nowrap;
-      line-height: 1.3;
-      margin-top: 2px;
-    }
-
-    @media (max-width: 375px) {
-      .hero-title { font-size: 31px; }
-      .btn-gold { font-size: 10.5px; letter-spacing: 0.04em; }
-      .sticky-date { font-size: 8.5px; letter-spacing: 0.06em; }
-      .sticky-sub { font-size: 9.8px; }
-      .sticky-cta { padding: 10px 10px; font-size: 10px; }
+    /* Metric-Matched Fallback Fonts (Zero CLS) */
+    @font-face{font-family:'Cormorant Fallback';src:local('Georgia'),local('Times New Roman');size-adjust:96%;ascent-override:92%;descent-override:24%;line-gap-override:0%}
+    @font-face{font-family:'Jakarta Fallback';src:local('-apple-system'),local('BlinkMacSystemFont'),local('Segoe UI'),local('Roboto');size-adjust:101%;ascent-override:97%;descent-override:24%;line-gap-override:0%}
+
+    :root{
+      --bg-obsidian:#0B0907;
+      --bg-card:#191410;
+      --gold-primary:#D4AF6A;
+      --gold-light:#EAD3A3;
+      --gold-border:rgba(212,175,106,.36);
+      --text-ivory:#F5EFE6;
+      --text-sand:#CBBFA9;
+      --text-dim:#9C8F7A;
+      --font-serif:'Cormorant Garamond','Cormorant Fallback',Georgia,serif;
+      --font-sans:'Plus Jakarta Sans','Jakarta Fallback',-apple-system,BlinkMacSystemFont,sans-serif;
+    }
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;background:#060504;color:var(--text-ivory);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeSpeed}
+    body{min-height:100vh;background:radial-gradient(circle at 50% 0%,#1C1611 0%,var(--bg-obsidian) 58%,#070504 100%);display:flex;justify-content:center;overflow-x:hidden}
+
+    .page-shell{position:relative;width:100%;max-width:460px;min-height:100vh;background:linear-gradient(180deg,#130F0C 0%,var(--bg-obsidian) 32%,#0D0A08 100%);box-shadow:0 0 80px rgba(0,0,0,.9);padding-top:12px;padding-bottom:108px;overflow:hidden}
+
+    /* Fixed Double-Line Gold Frame + Obsidian Bezel Mask */
+    .luxury-frame-border{position:fixed;top:10px;bottom:10px;left:50%;transform:translate3d(-50%,0,0);width:calc(100% - 20px);max-width:440px;border:1px solid rgba(212,175,106,.48);border-radius:18px;box-shadow:0 0 0 28px #0B0907;pointer-events:none;z-index:40;contain:layout style}
+    .luxury-frame-border::before{content:'';position:absolute;inset:4px;border:1px solid rgba(234,211,163,.22);border-radius:14px}
+    .luxury-frame-border::after{content:'';position:absolute;top:0;left:0;right:0;height:22px;border-radius:17px 17px 0 0;background:linear-gradient(180deg,rgba(11,9,7,.82) 0%,rgba(11,9,7,0) 100%)}
+
+    .corner-star{position:absolute;width:10px;height:10px;color:var(--gold-light);opacity:.78;font-size:9px;line-height:10px;text-align:center;z-index:2}
+    .corner-star.tl{top:2px;left:3px}.corner-star.tr{top:2px;right:3px}.corner-star.bl{bottom:2px;left:3px}.corner-star.br{bottom:2px;right:3px}
+
+    /* GPU-Composited Night-Sky Stars */
+    .celestial-canvas{position:fixed;top:10px;bottom:10px;left:50%;transform:translate3d(-50%,0,0);width:calc(100% - 20px);max-width:440px;border-radius:18px;pointer-events:none;z-index:1;overflow:hidden;contain:strict}
+    .star-twinkle{position:absolute;border-radius:50%;background:radial-gradient(circle,#FFF8E7 0%,var(--gold-light) 45%,transparent 75%);will-change:opacity,transform;animation:twinklePulse var(--dur,4s) ease-in-out infinite var(--delay,0s)}
+    .star-twinkle.four-point{border-radius:0;background:transparent}
+    .star-twinkle.four-point::before,.star-twinkle.four-point::after{content:'';position:absolute;background:linear-gradient(90deg,transparent,#FFF6DF,transparent);top:50%;left:0;width:100%;height:1px;transform:translateY(-50%)}
+    .star-twinkle.four-point::after{transform:translateY(-50%) rotate(90deg)}
+    @keyframes twinklePulse{0%,100%{opacity:.16;transform:scale3d(.82,.82,1)}50%{opacity:.92;transform:scale3d(1.25,1.25,1)}}
+
+    .falling-star{position:absolute;width:72px;height:1.5px;background:linear-gradient(90deg,rgba(255,246,223,.95) 0%,rgba(212,175,106,.45) 45%,transparent 100%);border-radius:999px;opacity:0;will-change:transform,opacity;animation:meteorGlide var(--fdur,7s) cubic-bezier(.22,1,.36,1) infinite var(--fdelay,1s)}
+    .falling-star::before{content:'';position:absolute;left:0;top:50%;width:4px;height:4px;border-radius:50%;background:#FFF9EB;box-shadow:0 0 8px 2px rgba(234,211,163,.85);transform:translateY(-50%)}
+    @keyframes meteorGlide{0%{opacity:0;transform:translate3d(60px,-40px,0) rotate(-32deg) scaleX(.6)}12%{opacity:.9}38%,100%{opacity:0;transform:translate3d(-220px,145px,0) rotate(-32deg) scaleX(1.1)}}
+
+    @media(prefers-reduced-motion:reduce){.star-twinkle,.falling-star{animation:none!important;opacity:.35}.falling-star{display:none}}
+
+    .content-layer{position:relative;z-index:2;padding:0 10px}
+    .top-bar{display:flex;align-items:center;justify-content:space-between;padding:18px 22px 14px;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light)}
+    .top-bar span{white-space:nowrap}
+    .top-divider{height:1px;margin:0 22px;background:linear-gradient(90deg,transparent,rgba(212,175,106,.35),transparent)}
+
+    /* First-Fold Hero */
+    .hero{padding:20px 20px 26px;text-align:center}
+    .eyebrow{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-primary);margin-bottom:10px}
+    .hero-title{font-family:var(--font-serif);font-size:35px;font-weight:600;line-height:1.12;color:var(--text-ivory);letter-spacing:-.01em;margin-bottom:12px}
+    .hero-title em{font-style:italic;color:var(--gold-light);font-weight:500}
+    .hero-sub{font-size:13.5px;line-height:1.65;color:var(--text-sand);max-width:375px;margin:0 auto 22px}
+
+    .hero-composite-card{position:relative;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--gold-border);background:#14100C;box-shadow:0 22px 50px rgba(0,0,0,.72),inset 0 0 0 1px rgba(255,244,220,.08);margin-bottom:20px;contain:paint}
+    .hero-bg-venue{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:brightness(.86) contrast(1.06);transform:scale3d(1.02,1.02,1)}
+    .hero-vignette{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,9,7,.25) 0%,rgba(11,9,7,.12) 38%,rgba(11,9,7,.88) 76%,#0B0907 100%),radial-gradient(circle at 50% 72%,rgba(212,175,106,.22) 0%,transparent 62%);pointer-events:none}
+    .hero-fg-artist-wrap{position:absolute;left:50%;bottom:0;transform:translate3d(-50%,0,0);width:84%;height:56%;border-radius:18px 18px 0 0;overflow:hidden;border-top:1px solid rgba(234,211,163,.45);border-left:1px solid rgba(234,211,163,.25);border-right:1px solid rgba(234,211,163,.25);box-shadow:0 -12px 34px rgba(0,0,0,.75);background:#1B0E0D}
+    .hero-fg-artist{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+    .hero-fg-artist-fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 68%,rgba(11,9,7,.65) 100%);pointer-events:none}
+
+    /* Countdown */
+    .countdown-box{background:linear-gradient(180deg,rgba(25,20,16,.92) 0%,rgba(16,13,10,.96) 100%);border:1px solid var(--gold-border);border-radius:16px;padding:14px 14px 16px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+    .countdown-label{display:flex;align-items:center;justify-content:center;gap:8px;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:10px}
+    .pulse-dot{width:6px;height:6px;border-radius:50%;background:var(--gold-primary);box-shadow:0 0 8px var(--gold-primary);animation:dotPulse 2s ease-in-out infinite}
+    @keyframes dotPulse{0%,100%{opacity:.45;transform:scale3d(.9,.9,1)}50%{opacity:1;transform:scale3d(1.2,1.2,1)}}
+    .countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .cd-unit{background:rgba(11,9,7,.72);border:1px solid rgba(212,175,106,.22);border-radius:12px;padding:9px 4px;text-align:center}
+    .cd-num{display:block;font-family:var(--font-serif);font-size:25px;font-weight:600;line-height:1.05;color:var(--text-ivory);font-variant-numeric:tabular-nums}
+    .cd-tag{display:block;font-size:9px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dim);margin-top:3px}
+
+    /* Offscreen Content-Visibility Virtualization */
+    .section{padding:26px 20px 10px;content-visibility:auto;contain-intrinsic-size:auto 540px}
+    .reveal{opacity:0;transform:translate3d(0,14px,0);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1)}
+    .reveal.visible{opacity:1;transform:translate3d(0,0,0)}
+    .section-head{margin-bottom:18px}
+    .section-title{font-family:var(--font-serif);font-size:29px;font-weight:600;line-height:1.15;color:var(--text-ivory)}
+    .section-title em{font-style:italic;color:var(--gold-light);font-weight:500}
+
+    /* Cards & Grids */
+    .story-stack,.tiers-stack{display:flex;flex-direction:column;gap:15px}
+    .story-card,.artist-card{background:var(--bg-card);border:1px solid rgba(212,175,106,.26);border-radius:18px;overflow:hidden;box-shadow:0 14px 32px rgba(0,0,0,.45)}
+    .artist-card{border-color:var(--gold-border);border-radius:20px}
+    .story-img-wrap{width:100%;aspect-ratio:16/10;overflow:hidden;background:#1D1712}
+    .artist-img-wrap{width:100%;aspect-ratio:1/1;overflow:hidden;background:#1B0E0D}
+    .story-img-wrap img,.artist-img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+    .artist-img-wrap img{object-position:top center}
+    .story-body,.artist-body{padding:16px 18px 18px}
+    .story-kicker,.artist-meta-kicker{font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-primary);margin-bottom:6px}
+    .story-heading{font-family:var(--font-serif);font-size:22px;font-weight:600;color:var(--text-ivory);margin-bottom:6px}
+    .story-copy,.artist-bio{font-size:13px;line-height:1.6;color:var(--text-sand)}
+    .artist-bio{margin-bottom:14px}
+
+    .perks-grid{display:grid;grid-template-columns:1fr;gap:11px}
+    .perk-item{display:flex;align-items:flex-start;gap:13px;background:rgba(25,20,16,.78);border:1px solid rgba(212,175,106,.22);border-radius:14px;padding:14px 15px}
+    .perk-icon{flex-shrink:0;width:28px;height:28px;border-radius:50%;border:1px solid var(--gold-border);background:rgba(212,175,106,.1);color:var(--gold-light);display:flex;align-items:center;justify-content:center;font-size:12px;margin-top:1px}
+    .perk-title{font-size:13.5px;font-weight:600;color:var(--text-ivory);margin-bottom:3px}
+    .perk-desc{font-size:12.5px;line-height:1.52;color:var(--text-sand)}
+
+    .genre-pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+    .genre-pill{font-size:10.5px;font-weight:500;color:var(--gold-light);background:rgba(212,175,106,.09);border:1px solid rgba(212,175,106,.25);border-radius:999px;padding:5px 10px}
+
+    /* Flyweight Social Logo Buttons */
+    .social-row{display:flex;justify-content:center;gap:12px;padding-top:14px;border-top:1px solid rgba(212,175,106,.16)}
+    .social-icon-btn,.footer-socials a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;color:var(--gold-light);background:rgba(212,175,106,.09);border:1px solid rgba(212,175,106,.3);text-decoration:none;transition:background .2s ease,border-color .2s ease,transform .2s ease,color .2s ease}
+    .social-icon-btn:hover,.footer-socials a:hover{background:rgba(212,175,106,.22);border-color:var(--gold-primary);color:var(--text-ivory);transform:translate3d(0,-1px,0)}
+    .social-icon-btn svg,.footer-socials a svg{width:18px;height:18px;display:block}
+
+    /* Tiers */
+    .tier-card{position:relative;background:linear-gradient(180deg,#1B1510 0%,#130F0C 100%);border:1px solid rgba(212,175,106,.28);border-radius:18px;padding:18px 18px 20px;box-shadow:0 14px 30px rgba(0,0,0,.42)}
+    .tier-card.featured{border-color:var(--gold-primary);background:linear-gradient(180deg,#221A12 0%,#15100C 100%);box-shadow:0 18px 38px rgba(212,175,106,.12)}
+    .tier-badge{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#0B0907;background:linear-gradient(135deg,var(--gold-light),var(--gold-primary));padding:4px 10px;border-radius:999px;margin-bottom:10px}
+    .tier-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+    .tier-name{font-family:var(--font-serif);font-size:23px;font-weight:600;color:var(--text-ivory)}
+    .tier-price{font-family:var(--font-serif);font-size:22px;font-weight:600;color:var(--gold-light);white-space:nowrap}
+    .tier-price span{display:block;font-family:var(--font-sans);font-size:9.5px;font-weight:500;color:var(--text-dim);text-align:right}
+    .tier-list{list-style:none;margin:10px 0 16px;display:flex;flex-direction:column;gap:7px}
+    .tier-list li{position:relative;padding-left:16px;font-size:12.5px;line-height:1.5;color:var(--text-sand)}
+    .tier-list li::before{content:'✦';position:absolute;left:0;top:0;font-size:9px;color:var(--gold-primary)}
+
+    .btn-gold{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;padding:13px 12px;border-radius:12px;background:linear-gradient(135deg,#EDD7A7 0%,#CFA65B 100%);color:#0B0907;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 8px 22px rgba(212,175,106,.25);transition:transform .18s ease}
+    .btn-gold:active{transform:scale3d(.985,.985,1)}
+    .btn-gold .brand-case,.sticky-cta .brand-case{text-transform:none;letter-spacing:.01em}
+
+    /* Footer */
+    .footer{padding:24px 20px 16px;text-align:center;font-size:11px;line-height:1.65;color:var(--text-dim);content-visibility:auto;contain-intrinsic-size:auto 170px}
+    .footer strong{color:var(--gold-light);font-weight:600}
+    .footer-socials-label{margin-top:14px;font-size:9.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-primary)}
+    .footer-socials{display:flex;justify-content:center;gap:14px;margin-top:10px}
+
+    /* Sticky Bottom Bar */
+    .sticky-bar{position:fixed;bottom:22px;left:50%;transform:translate3d(-50%,0,0);width:calc(100% - 44px);max-width:416px;background:rgba(15,12,9,.96);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--gold-border);border-radius:14px;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:2147483647;box-shadow:0 14px 36px rgba(0,0,0,.92)}
+    .sticky-cta{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:11px 13px;border-radius:10px;background:linear-gradient(135deg,#EDD7A7 0%,#CFA65B 100%);color:#0B0907;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(212,175,106,.28)}
+    .sticky-meta{min-width:0;flex:1;text-align:right}
+    .sticky-date{font-size:9.2px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold-light);white-space:nowrap;line-height:1.25}
+    .sticky-sub{font-size:10.5px;font-weight:500;color:var(--text-sand);white-space:nowrap;line-height:1.3;margin-top:2px}
+
+    @media(max-width:375px){
+      .hero-title{font-size:31px}
+      .btn-gold{font-size:10.5px;letter-spacing:.04em}
+      .sticky-date{font-size:8.5px;letter-spacing:.06em}
+      .sticky-sub{font-size:9.8px}
+      .sticky-cta{padding:10px;font-size:10px}
     }
   </style>
 </head>
 <body>
-  <noscript>
-    <img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1177073685175793&ev=PageView&noscript=1" />
-  </noscript>
+  <!-- Flyweight Reusable SVG Sprite Sheet (Defined Once, Referenced in O(1)) -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <symbol id="ico-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+      </symbol>
+      <symbol id="ico-yt" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+      </symbol>
+      <symbol id="ico-sp" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+      </symbol>
+    </defs>
+  </svg>
 
   <div class="page-shell">
-    <!-- Continuous Double-Line Champagne Gold Perimeter Frame + Solid Obsidian Outer Bezel Mask -->
+    <!-- Fixed Double-Line Gold Frame + Obsidian Bezel Mask -->
     <div class="luxury-frame-border" aria-hidden="true">
       <span class="corner-star tl">✦</span>
       <span class="corner-star tr">✦</span>
@@ -977,32 +202,31 @@
       <span class="corner-star br">✦</span>
     </div>
 
-    <!-- GPU-Accelerated Udaipur Night-Sky Twinkling & Falling Stars -->
+    <!-- GPU-Composited Night-Sky Stars -->
     <div class="celestial-canvas" aria-hidden="true">
-      <span class="star-twinkle four-point" style="top: 6%; left: 14%; width: 11px; height: 11px; --dur: 3.8s; --delay: 0.2s;"></span>
-      <span class="star-twinkle" style="top: 11%; right: 16%; width: 3px; height: 3px; --dur: 4.5s; --delay: 1.1s;"></span>
-      <span class="star-twinkle four-point" style="top: 24%; right: 11%; width: 9px; height: 9px; --dur: 4.2s; --delay: 0.7s;"></span>
-      <span class="star-twinkle" style="top: 33%; left: 9%; width: 3.5px; height: 3.5px; --dur: 3.4s; --delay: 1.9s;"></span>
-      <span class="star-twinkle four-point" style="top: 47%; left: 12%; width: 10px; height: 10px; --dur: 4.9s; --delay: 0.5s;"></span>
-      <span class="star-twinkle" style="top: 56%; right: 14%; width: 3px; height: 3px; --dur: 3.6s; --delay: 2.3s;"></span>
-      <span class="star-twinkle four-point" style="top: 69%; right: 10%; width: 11px; height: 11px; --dur: 4.4s; --delay: 1.4s;"></span>
-      <span class="star-twinkle" style="top: 78%; left: 15%; width: 3.5px; height: 3.5px; --dur: 3.9s; --delay: 0.8s;"></span>
-      <span class="star-twinkle four-point" style="top: 86%; left: 11%; width: 9px; height: 9px; --dur: 4.7s; --delay: 2.1s;"></span>
+      <span class="star-twinkle four-point" style="top:6%;left:14%;width:11px;height:11px;--dur:3.8s;--delay:.2s"></span>
+      <span class="star-twinkle" style="top:11%;right:16%;width:3px;height:3px;--dur:4.5s;--delay:1.1s"></span>
+      <span class="star-twinkle four-point" style="top:24%;right:11%;width:9px;height:9px;--dur:4.2s;--delay:.7s"></span>
+      <span class="star-twinkle" style="top:33%;left:9%;width:3.5px;height:3.5px;--dur:3.4s;--delay:1.9s"></span>
+      <span class="star-twinkle four-point" style="top:47%;left:12%;width:10px;height:10px;--dur:4.9s;--delay:.5s"></span>
+      <span class="star-twinkle" style="top:56%;right:14%;width:3px;height:3px;--dur:3.6s;--delay:2.3s"></span>
+      <span class="star-twinkle four-point" style="top:69%;right:10%;width:11px;height:11px;--dur:4.4s;--delay:1.4s"></span>
+      <span class="star-twinkle" style="top:78%;left:15%;width:3.5px;height:3.5px;--dur:3.9s;--delay:.8s"></span>
+      <span class="star-twinkle four-point" style="top:86%;left:11%;width:9px;height:9px;--dur:4.7s;--delay:2.1s"></span>
 
-      <span class="falling-star" style="top: 8%; right: 4%; --fdur: 6.8s; --fdelay: 0.8s;"></span>
-      <span class="falling-star" style="top: 39%; right: 2%; --fdur: 8.2s; --fdelay: 3.6s;"></span>
-      <span class="falling-star" style="top: 68%; right: 6%; --fdur: 7.4s; --fdelay: 5.9s;"></span>
+      <span class="falling-star" style="top:8%;right:4%;--fdur:6.8s;--fdelay:.8s"></span>
+      <span class="falling-star" style="top:39%;right:2%;--fdur:8.2s;--fdelay:3.6s"></span>
+      <span class="falling-star" style="top:68%;right:6%;--fdur:7.4s;--fdelay:5.9s"></span>
     </div>
 
     <main class="content-layer">
-      <!-- Top Bar -->
       <header class="top-bar">
         <span>TAJ EXOTICA • UDAIPUR</span>
         <span>31 DEC 2026</span>
       </header>
       <div class="top-divider"></div>
 
-      <!-- Hero Section (Zero CTA First Fold) -->
+      <!-- First Fold (Zero CTA) -->
       <section class="hero">
         <span class="eyebrow">The Starlit Soirée</span>
         <h1 class="hero-title">One Last Soirée Under the <em>Udaipur Stars.</em></h1>
@@ -1010,14 +234,15 @@
           Leave the city rush behind for a quieter, richer way to ring in 2027. Set against the serene Aravali hills, this intimate New Year’s Eve gathering pairs Twin Strings’ soulful live music with candlelit open-air dining—crafted for couples and discerning guests who value unhurried luxury.
         </p>
 
-        <!-- Layered Taj Exotica Aravali Background + Twin Strings Foreground -->
         <div class="hero-composite-card">
           <img
             class="hero-bg-venue"
-            src="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=960&auto=format&q=85"
+            src="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=880&fm=webp&q=82"
             alt="Taj Exotica Resort & Spa, Aravali, Udaipur at twilight"
+            width="880"
+            height="426"
             fetchpriority="high"
-            decoding="async"
+            decoding="sync"
             onerror="this.style.display='none'"
           />
           <div class="hero-vignette"></div>
@@ -1026,42 +251,31 @@
               class="hero-fg-artist"
               src="https://admin.artistarena.in/public/uploads/artists/69dddb28748b3_Twin_Strings.webp"
               alt="Twin Strings performing live at The Starlit Soirée"
+              width="600"
+              height="600"
               fetchpriority="high"
-              decoding="async"
+              decoding="sync"
               onerror="this.parentElement.style.display='none'"
             />
             <div class="hero-fg-artist-fade"></div>
           </div>
         </div>
 
-        <!-- Live FOMO Countdown Timer -->
         <div class="countdown-box" aria-label="Countdown to 31 December 2026, 8:00 PM IST">
           <div class="countdown-label">
             <span class="pulse-dot"></span>
             <span>Doors Open In • Limited Aravali Passes</span>
           </div>
           <div class="countdown-grid">
-            <div class="cd-unit">
-              <span class="cd-num" id="cd-days">--</span>
-              <span class="cd-tag">Days</span>
-            </div>
-            <div class="cd-unit">
-              <span class="cd-num" id="cd-hours">--</span>
-              <span class="cd-tag">Hours</span>
-            </div>
-            <div class="cd-unit">
-              <span class="cd-num" id="cd-mins">--</span>
-              <span class="cd-tag">Mins</span>
-            </div>
-            <div class="cd-unit">
-              <span class="cd-num" id="cd-secs">--</span>
-              <span class="cd-tag">Secs</span>
-            </div>
+            <div class="cd-unit"><span class="cd-num" id="cd-days">--</span><span class="cd-tag">Days</span></div>
+            <div class="cd-unit"><span class="cd-num" id="cd-hours">--</span><span class="cd-tag">Hours</span></div>
+            <div class="cd-unit"><span class="cd-num" id="cd-mins">--</span><span class="cd-tag">Mins</span></div>
+            <div class="cd-unit"><span class="cd-num" id="cd-secs">--</span><span class="cd-tag">Secs</span></div>
           </div>
         </div>
       </section>
 
-      <!-- The Sanctuary & Open-Air Gala -->
+      <!-- The Sanctuary & Gala -->
       <section class="section reveal">
         <div class="section-head">
           <span class="eyebrow">The Setting</span>
@@ -1072,8 +286,10 @@
           <article class="story-card">
             <div class="story-img-wrap">
               <img
-                src="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=800&auto=format&q=80"
+                src="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/d71de811eebdb1591d735903339981d5d8baa7ab-1920x930.jpg?w=760&fm=webp&q=80"
                 alt="Candlelit pavilion and twilight architecture at Taj Exotica Resort & Spa, Aravali, Udaipur"
+                width="760"
+                height="475"
                 loading="lazy"
                 decoding="async"
                 onerror="this.parentElement.style.display='none'"
@@ -1093,6 +309,8 @@
               <img
                 src="https://gos3.ibcdn.com/6657725c25db11e980150242ac110002.jpg"
                 alt="Open-air gala lawn dining under the Udaipur night sky"
+                width="760"
+                height="475"
                 loading="lazy"
                 decoding="async"
                 onerror="this.parentElement.style.display='none'"
@@ -1160,6 +378,8 @@
             <img
               src="https://admin.artistarena.in/public/uploads/artists/69dddb28748b3_Twin_Strings.webp"
               alt="Twin Strings — Delhi four-piece live band"
+              width="600"
+              height="600"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.style.display='none'"
@@ -1179,23 +399,9 @@
               <span class="genre-pill">Afro-Inspired Grooves</span>
             </div>
             <div class="social-row">
-              <a class="social-icon-btn" href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-              </a>
-              <a class="social-icon-btn" href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                </svg>
-              </a>
-              <a class="social-icon-btn" href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
-                </svg>
-              </a>
+              <a class="social-icon-btn" href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
+              <a class="social-icon-btn" href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube"><svg><use href="#ico-yt"/></svg></a>
+              <a class="social-icon-btn" href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify"><svg><use href="#ico-sp"/></svg></a>
             </div>
           </div>
         </article>
@@ -1209,7 +415,6 @@
         </div>
 
         <div class="tiers-stack">
-          <!-- Tier 1: Silver -->
           <article class="tier-card">
             <div class="tier-top">
               <h3 class="tier-name">Silver Pass</h3>
@@ -1220,17 +425,9 @@
               <li>Lavish New Year’s Eve gala dinner included</li>
               <li>Select alcoholic &amp; non-alcoholic beverages</li>
             </ul>
-            <a
-              class="btn-gold thumpn-cta"
-              href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-tier="Silver Pass"
-              data-value="15000"
-            >Claim Silver Access on <span class="brand-case">thumpN</span></a>
+            <a class="btn-gold thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="Silver Pass" data-value="15000">Claim Silver Access on <span class="brand-case">thumpN</span></a>
           </article>
 
-          <!-- Tier 2: Gold (Featured) -->
           <article class="tier-card featured">
             <span class="tier-badge">Most Chosen by Couples</span>
             <div class="tier-top">
@@ -1242,17 +439,9 @@
               <li>Lavish New Year’s Eve gala dinner included</li>
               <li>Upgraded premium beverage selection throughout the evening</li>
             </ul>
-            <a
-              class="btn-gold thumpn-cta"
-              href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-tier="Gold Pass"
-              data-value="25000"
-            >Reserve Curated Gold on <span class="brand-case">thumpN</span></a>
+            <a class="btn-gold thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="Gold Pass" data-value="25000">Reserve Curated Gold on <span class="brand-case">thumpN</span></a>
           </article>
 
-          <!-- Tier 3: Platinum & Luxury Stays -->
           <article class="tier-card">
             <div class="tier-top">
               <h3 class="tier-name">Platinum &amp; Luxury Stays</h3>
@@ -1263,17 +452,9 @@
               <li>Full gala dinner &amp; top-tier premium beverages</li>
               <li>Dedicated concierge &amp; priority hospitality</li>
             </ul>
-            <a
-              class="btn-gold thumpn-cta"
-              href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-tier="Platinum & Luxury Stays"
-              data-value="50000"
-            >Claim Stay &amp; Gala on <span class="brand-case">thumpN</span></a>
+            <a class="btn-gold thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="Platinum & Luxury Stays" data-value="50000">Claim Stay &amp; Gala on <span class="brand-case">thumpN</span></a>
           </article>
 
-          <!-- Tier 4: Private Pool Villas & The Residence -->
           <article class="tier-card">
             <div class="tier-top">
               <h3 class="tier-name">Pool Villas &amp; The Residence</h3>
@@ -1284,56 +465,28 @@
               <li>Bespoke butler service &amp; ultra-luxury Aravali retreat</li>
               <li>All-inclusive gala dining &amp; finest cellar pours</li>
             </ul>
-            <a
-              class="btn-gold thumpn-cta"
-              href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-tier="Private Pool Villas & The Residence"
-              data-value="135000"
-            >Reserve Private Sanctuary on <span class="brand-case">thumpN</span></a>
+            <a class="btn-gold thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="Private Pool Villas & The Residence" data-value="135000">Reserve Private Sanctuary on <span class="brand-case">thumpN</span></a>
           </article>
         </div>
       </section>
 
-      <!-- Minimal Luxury Footer with Twin Strings Official Logos -->
+      <!-- Footer -->
       <footer class="footer">
         <strong>The Starlit Soirée</strong> • 31 December 2026<br />
         Taj Exotica Resort &amp; Spa, Aravali, Udaipur<br />
         Official Ticketing Partner: <strong>thumpN</strong>
         <div class="footer-socials-label">Follow Twin Strings</div>
         <div class="footer-socials" aria-label="Twin Strings Official Social Channels">
-          <a href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-            </svg>
-          </a>
-          <a href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-            </svg>
-          </a>
-          <a href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
-            </svg>
-          </a>
+          <a href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
+          <a href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube"><svg><use href="#ico-yt"/></svg></a>
+          <a href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify"><svg><use href="#ico-sp"/></svg></a>
         </div>
       </footer>
     </main>
 
-    <!-- Single Sticky Bottom Floating Bar (Safely Inset Inside Gold Border) -->
+    <!-- Sticky Bottom Bar -->
     <div class="sticky-bar" role="region" aria-label="Quick Reservation">
-      <a
-        class="sticky-cta thumpn-cta"
-        href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live"
-        target="_blank"
-        rel="noopener noreferrer"
-        data-tier="The Starlit Soiree General"
-        data-value="15000"
-      >Claim Passes on <span class="brand-case">thumpN</span></a>
+      <a class="sticky-cta thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="The Starlit Soiree General" data-value="15000">Claim Passes on <span class="brand-case">thumpN</span></a>
       <div class="sticky-meta">
         <div class="sticky-date">31 DEC 2026 • UDAIPUR</div>
         <div class="sticky-sub">Limited Aravali Passes</div>
@@ -1341,83 +494,104 @@
     </div>
   </div>
 
-  <script>
+  <!-- DSA-Optimized Runtime: O(1) Lookup Table, Dirty-Checked DOM Writes, Hash-Map UTM Merge & Event Delegation -->
+  <script defer>
     (function () {
-      // 1. Live Countdown Timer to 31 December 2026, 8:00 PM IST (+05:30)
-      var targetTime = new Date('2026-12-31T20:00:00+05:30').getTime();
-      var elDays = document.getElementById('cd-days');
-      var elHours = document.getElementById('cd-hours');
-      var elMins = document.getElementById('cd-mins');
-      var elSecs = document.getElementById('cd-secs');
+      'use strict';
 
-      function pad(n) {
-        return n < 10 ? '0' + n : String(n);
+      // 1. O(1) Precomputed 2-Digit Lookup Table + Dirty-Checked Countdown Renderer
+      var PAD = new Array(100);
+      for (var i = 0; i < 100; i++) PAD[i] = i < 10 ? '0' + i : '' + i;
+      function fmt(n) { return n < 100 ? PAD[n] : '' + n; }
+
+      var TARGET_MS = 1798727400000; // 2026-12-31T20:00:00+05:30 epoch ms (O(1) constant)
+      var dEl = document.getElementById('cd-days');
+      var hEl = document.getElementById('cd-hours');
+      var mEl = document.getElementById('cd-mins');
+      var sEl = document.getElementById('cd-secs');
+      var prevD = -1, prevH = -1, prevM = -1, prevS = -1;
+
+      function tick() {
+        var rem = TARGET_MS - Date.now();
+        if (rem < 0) rem = 0;
+        var totalSec = (rem / 1000) | 0;
+        var d = (totalSec / 86400) | 0;
+        var remDay = totalSec - d * 86400;
+        var h = (remDay / 3600) | 0;
+        var remHr = remDay - h * 3600;
+        var m = (remHr / 60) | 0;
+        var s = remHr - m * 60;
+
+        // Dirty-check: only touch DOM nodes whose value changed
+        if (d !== prevD) { prevD = d; if (dEl) dEl.textContent = fmt(d); }
+        if (h !== prevH) { prevH = h; if (hEl) hEl.textContent = fmt(h); }
+        if (m !== prevM) { prevM = m; if (mEl) mEl.textContent = fmt(m); }
+        if (s !== prevS) { prevS = s; if (sEl) sEl.textContent = fmt(s); }
       }
+      tick();
+      setInterval(tick, 1000);
 
-      function updateCountdown() {
-        var now = Date.now();
-        var diff = Math.max(0, targetTime - now);
-        var days = Math.floor(diff / 86400000);
-        var hours = Math.floor((diff % 86400000) / 3600000);
-        var mins = Math.floor((diff % 3600000) / 60000);
-        var secs = Math.floor((diff % 60000) / 1000);
-
-        if (elDays) elDays.textContent = pad(days);
-        if (elHours) elHours.textContent = pad(hours);
-        if (elMins) elMins.textContent = pad(mins);
-        if (elSecs) elSecs.textContent = pad(secs);
-      }
-
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
-
-      // 2. Lightweight IntersectionObserver Scroll Reveal
-      var reveals = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
-
-        reveals.forEach(function (el) { observer.observe(el); });
-      } else {
-        reveals.forEach(function (el) { el.classList.add('visible'); });
-      }
-
-      // 3. Preserve Incoming UTM / fbclid Query Params & Fire Meta Pixel AddToCart on thumpN Clicks
-      var incomingSearch = window.location.search;
-      var ctas = document.querySelectorAll('.thumpn-cta');
-
-      ctas.forEach(function (btn) {
-        if (incomingSearch && incomingSearch.length > 1) {
+      // 2. O(N + M) Single-Pass Hash-Map UTM/fbclid Merge
+      var search = window.location.search;
+      if (search && search.length > 1) {
+        var incoming = new URLSearchParams(search);
+        var ctas = document.querySelectorAll('.thumpn-cta');
+        for (var j = 0; j < ctas.length; j++) {
           try {
-            var url = new URL(btn.href);
-            var incomingParams = new URLSearchParams(incomingSearch);
-            incomingParams.forEach(function (val, key) {
-              if (!url.searchParams.has(key)) {
-                url.searchParams.set(key, val);
-              }
-            });
-            btn.href = url.toString();
+            var u = new URL(ctas[j].href);
+            incoming.forEach(function (v, k) { if (!u.searchParams.has(k)) u.searchParams.set(k, v); });
+            ctas[j].href = u.toString();
           } catch (e) {}
         }
+      }
 
-        btn.addEventListener('click', function () {
-          var tierName = btn.getAttribute('data-tier') || 'The Starlit Soiree Pass';
-          var tierVal = Number(btn.getAttribute('data-value')) || 15000;
-          if (typeof window.fbq === 'function') {
-            window.fbq('track', 'AddToCart', {
-              content_name: tierName,
-              content_category: 'New Years Eve Event',
-              currency: 'INR',
-              value: tierVal
-            });
-          }
-        });
+      // 3. O(1) Delegated Click Listener for Meta Pixel AddToCart
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest ? e.target.closest('.thumpn-cta') : null;
+        if (!btn) return;
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'AddToCart', {
+            content_name: btn.getAttribute('data-tier') || 'The Starlit Soiree Pass',
+            content_category: 'New Years Eve Event',
+            currency: 'INR',
+            value: +btn.getAttribute('data-value') || 15000
+          });
+        }
+      }, { passive: true });
+
+      // 4. Idle-Scheduled IntersectionObserver + Non-Blocking Meta Pixel Bootstrap
+      var rIC = window.requestIdleCallback || function (cb) { setTimeout(cb, 1); };
+
+      rIC(function () {
+        var reveals = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            for (var k = 0; k < entries.length; k++) {
+              if (entries[k].isIntersecting) {
+                entries[k].target.classList.add('visible');
+                io.unobserve(entries[k].target);
+              }
+            }
+          }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
+          for (var r = 0; r < reveals.length; r++) io.observe(reveals[r]);
+        } else {
+          for (var r2 = 0; r2 < reveals.length; r2++) reveals[r2].classList.add('visible');
+        }
+      });
+
+      var pvFired = false;
+      function bootPixel() {
+        if (pvFired || document.visibilityState !== 'visible') return;
+        pvFired = true;
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('set', 'autoConfig', 'false', '1177073685175793');
+        fbq('init', '1177073685175793');
+        fbq('track', 'PageView');
+      }
+
+      requestAnimationFrame(function () { requestAnimationFrame(bootPixel); });
+      document.addEventListener('visibilitychange', function () {
+        if (!pvFired && document.visibilityState === 'visible') bootPixel();
       });
     })();
   </script>
