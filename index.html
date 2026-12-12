@@ -102,7 +102,7 @@
       overflow-x: hidden;
     }
 
-    /* Mobile-First Luxury Invitation Container (Balanced Bottom Clearance Above Sticky Bar) */
+    /* Mobile-First Luxury Invitation Container */
     .page-shell {
       position: relative;
       width: 100%;
@@ -110,21 +110,24 @@
       min-height: 100vh;
       background: linear-gradient(180deg, #130F0C 0%, var(--bg-obsidian) 32%, #0D0A08 100%);
       box-shadow: 0 0 80px rgba(0, 0, 0, 0.9);
-      padding-bottom: 104px;
+      padding-top: 12px;
+      padding-bottom: 108px;
       overflow: hidden;
     }
 
-    /* Continuous Double-Line Champagne Gold Perimeter Frame */
+    /* Continuous Double-Line Champagne Gold Perimeter Frame + Solid Obsidian Outer Bezel Mask */
     .luxury-frame-border {
       position: fixed;
-      top: 6px;
-      bottom: 6px;
+      top: 10px;
+      bottom: 10px;
       left: 50%;
       transform: translateX(-50%);
-      width: calc(100% - 12px);
-      max-width: 448px;
-      border: 1px solid rgba(212, 175, 106, 0.42);
+      width: calc(100% - 20px);
+      max-width: 440px;
+      border: 1px solid rgba(212, 175, 106, 0.48);
       border-radius: 18px;
+      /* Masks scrolling content outside the frame & rounded corners in solid obsidian */
+      box-shadow: 0 0 0 28px #0B0907;
       pointer-events: none;
       z-index: 40;
     }
@@ -133,8 +136,20 @@
       content: '';
       position: absolute;
       inset: 4px;
-      border: 1px solid rgba(234, 211, 163, 0.18);
+      border: 1px solid rgba(234, 211, 163, 0.22);
       border-radius: 14px;
+    }
+
+    /* Subtle top edge vignette inside the frame so scrolling photos fade smoothly at the top border */
+    .luxury-frame-border::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 22px;
+      border-radius: 17px 17px 0 0;
+      background: linear-gradient(180deg, rgba(11, 9, 7, 0.82) 0%, rgba(11, 9, 7, 0) 100%);
     }
 
     .corner-star {
@@ -142,10 +157,11 @@
       width: 10px;
       height: 10px;
       color: var(--gold-light);
-      opacity: 0.72;
+      opacity: 0.78;
       font-size: 9px;
       line-height: 10px;
       text-align: center;
+      z-index: 2;
     }
     .corner-star.tl { top: 2px; left: 3px; }
     .corner-star.tr { top: 2px; right: 3px; }
@@ -155,12 +171,13 @@
     /* GPU-Accelerated Udaipur Night-Sky Twinkling & Falling Stars */
     .celestial-canvas {
       position: fixed;
-      top: 0;
+      top: 10px;
+      bottom: 10px;
       left: 50%;
       transform: translateX(-50%);
-      width: 100%;
-      max-width: 460px;
-      height: 100vh;
+      width: calc(100% - 20px);
+      max-width: 440px;
+      border-radius: 18px;
       pointer-events: none;
       z-index: 1;
       overflow: hidden;
@@ -249,10 +266,12 @@
       .falling-star { display: none; }
     }
 
-    /* Main Content Layer Above Stars */
+    /* Main Content Layer Strictly Inside Frame Insets */
     .content-layer {
       position: relative;
       z-index: 2;
+      padding-left: 10px;
+      padding-right: 10px;
     }
 
     /* Top Event Bar */
@@ -260,7 +279,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 24px 28px 14px;
+      padding: 18px 22px 14px;
       font-size: 10px;
       font-weight: 600;
       letter-spacing: 0.18em;
@@ -274,13 +293,13 @@
 
     .top-divider {
       height: 1px;
-      margin: 0 28px;
+      margin: 0 22px;
       background: linear-gradient(90deg, transparent, rgba(212, 175, 106, 0.35), transparent);
     }
 
     /* Hero Section — Zero CTA First Fold */
     .hero {
-      padding: 20px 26px 26px;
+      padding: 20px 20px 26px;
       text-align: center;
     }
 
@@ -455,7 +474,7 @@
 
     /* Section Containers & Progressive Reveal */
     .section {
-      padding: 26px 26px 10px;
+      padding: 26px 20px 10px;
     }
 
     .reveal {
@@ -807,9 +826,9 @@
       letter-spacing: 0.01em;
     }
 
-    /* Footer with Official Artist Logo Buttons — Tight & Clean Clearance Above Floating Bar */
+    /* Footer with Official Artist Logo Buttons */
     .footer {
-      padding: 24px 28px 14px;
+      padding: 24px 20px 16px;
       text-align: center;
       font-size: 11px;
       line-height: 1.65;
@@ -864,19 +883,19 @@
       display: block;
     }
 
-    /* Sticky Bottom Bar — Left-Aligned CTA Clears Bottom-Right Corner */
+    /* Sticky Bottom Bar — Safely Inset Inside the Gold Border */
     .sticky-bar {
       position: fixed;
-      bottom: 14px;
+      bottom: 22px;
       left: 50%;
       transform: translateX(-50%);
-      width: calc(100% - 28px);
-      max-width: 432px;
+      width: calc(100% - 44px);
+      max-width: 416px;
       background: rgba(15, 12, 9, 0.96);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border: 1px solid var(--gold-border);
-      border-radius: 16px;
+      border-radius: 14px;
       padding: 10px 12px;
       display: flex;
       align-items: center;
@@ -892,8 +911,8 @@
       align-items: center;
       justify-content: center;
       gap: 4px;
-      padding: 11px 14px;
-      border-radius: 11px;
+      padding: 11px 13px;
+      border-radius: 10px;
       background: linear-gradient(135deg, #EDD7A7 0%, #CFA65B 100%);
       color: #0B0907;
       font-size: 11px;
@@ -917,9 +936,9 @@
     }
 
     .sticky-date {
-      font-size: 9.5px;
+      font-size: 9.2px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: var(--gold-light);
       white-space: nowrap;
@@ -927,7 +946,7 @@
     }
 
     .sticky-sub {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 500;
       color: var(--text-sand);
       white-space: nowrap;
@@ -938,9 +957,9 @@
     @media (max-width: 375px) {
       .hero-title { font-size: 31px; }
       .btn-gold { font-size: 10.5px; letter-spacing: 0.04em; }
-      .sticky-date { font-size: 8.8px; letter-spacing: 0.07em; }
-      .sticky-sub { font-size: 10px; }
-      .sticky-cta { padding: 10px 11px; font-size: 10px; }
+      .sticky-date { font-size: 8.5px; letter-spacing: 0.06em; }
+      .sticky-sub { font-size: 9.8px; }
+      .sticky-cta { padding: 10px 10px; font-size: 10px; }
     }
   </style>
 </head>
@@ -950,7 +969,7 @@
   </noscript>
 
   <div class="page-shell">
-    <!-- Continuous Double-Line Champagne Gold Perimeter Frame -->
+    <!-- Continuous Double-Line Champagne Gold Perimeter Frame + Solid Obsidian Outer Bezel Mask -->
     <div class="luxury-frame-border" aria-hidden="true">
       <span class="corner-star tl">✦</span>
       <span class="corner-star tr">✦</span>
@@ -1305,7 +1324,7 @@
       </footer>
     </main>
 
-    <!-- Single Sticky Bottom Floating Bar (CTA Left so Bottom-Right Corner is Clear) -->
+    <!-- Single Sticky Bottom Floating Bar (Safely Inset Inside Gold Border) -->
     <div class="sticky-bar" role="region" aria-label="Quick Reservation">
       <a
         class="sticky-cta thumpn-cta"
