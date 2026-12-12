@@ -649,31 +649,40 @@
       padding: 5px 10px;
     }
 
+    /* Social Icon Buttons (Artist Card) */
     .social-row {
       display: flex;
-      gap: 8px;
-      padding-top: 12px;
+      justify-content: center;
+      gap: 12px;
+      padding-top: 14px;
       border-top: 1px solid rgba(212, 175, 106, 0.16);
     }
 
-    .social-link {
-      flex: 1;
-      text-align: center;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      color: var(--text-ivory);
+    .social-icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: var(--gold-light);
+      background: rgba(212, 175, 106, 0.08);
+      border: 1px solid rgba(212, 175, 106, 0.28);
       text-decoration: none;
-      padding: 8px 6px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(212, 175, 106, 0.2);
-      transition: background 0.2s ease, border-color 0.2s ease;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
     }
 
-    .social-link:hover {
-      background: rgba(212, 175, 106, 0.14);
+    .social-icon-btn:hover {
+      background: rgba(212, 175, 106, 0.2);
       border-color: var(--gold-primary);
+      color: var(--text-ivory);
+      transform: translateY(-1px);
+    }
+
+    .social-icon-btn svg {
+      width: 18px;
+      height: 18px;
+      display: block;
     }
 
     /* Curated Pass & Stay Tiers */
@@ -798,7 +807,7 @@
       letter-spacing: 0.01em;
     }
 
-    /* Footer with Official Artist Links — Tight & Clean Clearance Above Floating Bar */
+    /* Footer with Official Artist Logo Buttons — Tight & Clean Clearance Above Floating Bar */
     .footer {
       padding: 24px 28px 14px;
       text-align: center;
@@ -824,27 +833,35 @@
     .footer-socials {
       display: flex;
       justify-content: center;
-      gap: 10px;
-      margin-top: 9px;
+      gap: 14px;
+      margin-top: 10px;
     }
 
     .footer-socials a {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--text-ivory);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: var(--gold-light);
       text-decoration: none;
-      padding: 8px 14px;
-      border-radius: 999px;
       border: 1px solid rgba(212, 175, 106, 0.34);
       background: rgba(212, 175, 106, 0.1);
-      transition: background 0.2s ease, border-color 0.2s ease;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
     }
 
     .footer-socials a:hover {
       background: rgba(212, 175, 106, 0.22);
       border-color: var(--gold-primary);
+      color: var(--text-ivory);
+      transform: translateY(-1px);
+    }
+
+    .footer-socials a svg {
+      width: 18px;
+      height: 18px;
+      display: block;
     }
 
     /* Sticky Bottom Bar — Left-Aligned CTA Clears Bottom-Right Corner */
@@ -1143,9 +1160,23 @@
               <span class="genre-pill">Afro-Inspired Grooves</span>
             </div>
             <div class="social-row">
-              <a class="social-link" href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a class="social-link" href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer">YouTube</a>
-              <a class="social-link" href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer">Spotify</a>
+              <a class="social-icon-btn" href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a class="social-icon-btn" href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+              </a>
+              <a class="social-icon-btn" href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                </svg>
+              </a>
             </div>
           </div>
         </article>
@@ -1246,16 +1277,30 @@
         </div>
       </section>
 
-      <!-- Minimal Luxury Footer with Twin Strings Social Channels -->
+      <!-- Minimal Luxury Footer with Twin Strings Official Logos -->
       <footer class="footer">
         <strong>The Starlit Soirée</strong> • 31 December 2026<br />
         Taj Exotica Resort &amp; Spa, Aravali, Udaipur<br />
         Official Ticketing Partner: <strong>thumpN</strong>
         <div class="footer-socials-label">Follow Twin Strings</div>
         <div class="footer-socials" aria-label="Twin Strings Official Social Channels">
-          <a href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer">YouTube</a>
-          <a href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer">Spotify</a>
+          <a href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UC25420389220594176" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on YouTube" title="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+          <a href="https://open.spotify.com/artist/372638495029384756" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Spotify" title="Spotify">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+            </svg>
+          </a>
         </div>
       </footer>
     </main>
