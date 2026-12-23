@@ -156,9 +156,14 @@
     .btn-gold:active{transform:scale3d(.985,.985,1)}
     .btn-gold .brand-case,.sticky-cta .brand-case{text-transform:none;letter-spacing:.01em}
 
-    /* Footer */
-    .footer{padding:24px 20px 16px;text-align:center;font-size:11px;line-height:1.65;color:var(--text-dim);content-visibility:auto;contain-intrinsic-size:auto 170px}
+    /* Footer & Concierge Desk */
+    .footer{padding:24px 20px 16px;text-align:center;font-size:11px;line-height:1.65;color:var(--text-dim);content-visibility:auto;contain-intrinsic-size:auto 240px}
     .footer strong{color:var(--gold-light);font-weight:600}
+    .concierge-card{margin:16px 0 14px;padding:15px 16px;border-radius:16px;background:linear-gradient(180deg,rgba(25,20,16,.92) 0%,rgba(16,13,10,.96) 100%);border:1px solid rgba(212,175,106,.32);box-shadow:0 12px 26px rgba(0,0,0,.38)}
+    .concierge-kicker{font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-primary);margin-bottom:8px}
+    .concierge-links{display:flex;flex-direction:column;gap:7px;align-items:center}
+    .concierge-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--text-ivory);text-decoration:none;font-size:12.5px;font-weight:500;letter-spacing:.02em;padding:4px 8px;border-radius:8px;transition:color .2s ease}
+    .concierge-link:hover{color:var(--gold-light)}
     .footer-socials-label{margin-top:14px;font-size:9.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-primary)}
     .footer-socials{display:flex;justify-content:center;gap:14px;margin-top:10px}
 
@@ -480,6 +485,15 @@
         <strong>The Starlit Soirée</strong> • 31 December 2026<br />
         Taj Exotica Resort &amp; Spa, Aravali, Udaipur<br />
         Official Ticketing Partner: <strong>thumpN</strong>
+
+        <div class="concierge-card" aria-label="Concierge Reservations">
+          <div class="concierge-kicker">Reserve Your NYE Plan</div>
+          <div class="concierge-links">
+            <a class="concierge-link" href="tel:+918000927264">+91-800-092-7264</a>
+            <a class="concierge-link" href="mailto:exotica.udaipur@tajhotels.com">exotica.udaipur@tajhotels.com</a>
+          </div>
+        </div>
+
         <div class="footer-socials-label">Follow Twin Strings</div>
         <div class="footer-socials" aria-label="Twin Strings Official Social Channels">
           <a href="https://www.instagram.com/twinstrings/" target="_blank" rel="noopener noreferrer" aria-label="Twin Strings on Instagram" title="Instagram"><svg><use href="#ico-ig"/></svg></a>
