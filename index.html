@@ -81,7 +81,10 @@
     .eyebrow{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-primary);margin-bottom:10px}
     .hero-title{font-family:var(--font-serif);font-size:35px;font-weight:600;line-height:1.12;color:var(--text-ivory);letter-spacing:-.01em;margin-bottom:12px}
     .hero-title em{font-style:italic;color:var(--gold-light);font-weight:500}
-    .hero-sub{font-size:13.5px;line-height:1.65;color:var(--text-sand);max-width:375px;margin:0 auto 22px}
+    .hero-sub{font-size:13.5px;line-height:1.65;color:var(--text-sand);max-width:375px;margin:0 auto 14px}
+
+    /* Pre-Qualification Price Pill in Hero */
+    .hero-meta-pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:6px 13px;border-radius:999px;background:rgba(212,175,106,.1);border:1px solid rgba(212,175,106,.34);color:var(--gold-light);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 auto 18px}
 
     .hero-composite-card{position:relative;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--gold-border);background:#14100C;box-shadow:0 22px 50px rgba(0,0,0,.72),inset 0 0 0 1px rgba(255,244,220,.08);margin-bottom:20px;contain:paint}
     .hero-bg-venue{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:brightness(.86) contrast(1.06);transform:scale3d(1.02,1.02,1)}
@@ -164,13 +167,14 @@
     .sticky-cta{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:11px 13px;border-radius:10px;background:linear-gradient(135deg,#EDD7A7 0%,#CFA65B 100%);color:#0B0907;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(212,175,106,.28)}
     .sticky-meta{min-width:0;flex:1;text-align:right}
     .sticky-date{font-size:9.2px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold-light);white-space:nowrap;line-height:1.25}
-    .sticky-sub{font-size:10.5px;font-weight:500;color:var(--text-sand);white-space:nowrap;line-height:1.3;margin-top:2px}
+    .sticky-sub{font-size:10.5px;font-weight:600;color:var(--text-sand);white-space:nowrap;line-height:1.3;margin-top:2px}
 
     @media(max-width:375px){
       .hero-title{font-size:31px}
+      .hero-meta-pill{font-size:9.5px;padding:5px 10px}
       .btn-gold{font-size:10.5px;letter-spacing:.04em}
       .sticky-date{font-size:8.5px;letter-spacing:.06em}
-      .sticky-sub{font-size:9.8px}
+      .sticky-sub{font-size:9.6px}
       .sticky-cta{padding:10px;font-size:10px}
     }
   </style>
@@ -233,6 +237,7 @@
         <p class="hero-sub">
           Leave the city rush behind for a quieter, richer way to ring in 2027. Set against the serene Aravali hills, this intimate New Year’s Eve gathering pairs Twin Strings’ soulful live music with candlelit open-air dining—crafted for couples and discerning guests who value unhurried luxury.
         </p>
+        <div class="hero-meta-pill">31 Dec 2026 • Taj Exotica, Udaipur • From ₹15,000</div>
 
         <div class="hero-composite-card">
           <img
@@ -489,7 +494,7 @@
       <a class="sticky-cta thumpn-cta" href="https://thumpn.com/event/9ARP2K/the-starlit-soiree-featuring-twin-strings-live" target="_blank" rel="noopener noreferrer" data-tier="The Starlit Soiree General" data-value="15000">Claim Passes on <span class="brand-case">thumpN</span></a>
       <div class="sticky-meta">
         <div class="sticky-date">31 DEC 2026 • UDAIPUR</div>
-        <div class="sticky-sub">Limited Aravali Passes</div>
+        <div class="sticky-sub">Passes from ₹15,000</div>
       </div>
     </div>
   </div>
@@ -545,11 +550,13 @@
         }
       }
 
-      // 3. O(1) Delegated Click Listener for Meta Pixel AddToCart
+      // 3. O(1) Delegated Click Listener for Meta Pixel AddToCart (with duplicate-tap guard)
       document.addEventListener('click', function (e) {
         var btn = e.target.closest ? e.target.closest('.thumpn-cta') : null;
         if (!btn) return;
+        if (btn.dataset && btn.dataset.atcFired) return;
         if (typeof window.fbq === 'function') {
+          if (btn.dataset) btn.dataset.atcFired = '1';
           window.fbq('track', 'AddToCart', {
             content_name: btn.getAttribute('data-tier') || 'The Starlit Soiree Pass',
             content_category: 'New Years Eve Event',
